@@ -19,7 +19,7 @@ _**iperf -c server_ip  # On client**_
 
 File > Save.
 
-Run the Test on personal Command Line/Terminal :
+* Run the Test on personal Command Line/Terminal :
 
 For better and more accurate test results, run the test on a command line terminal in Linux and store the results in a JTL file. This avoids the overhead introduced by the GUI.
 
