@@ -70,6 +70,7 @@ In Faveo, we use the Boundary Extractor to get the cookie name and value.
 ![image](https://github.com/ladybirdweb/performance-testing/assets/153915182/ab79c71e-66fd-4cca-af95-ae72888981c4)
 
 * Step 5: Add a JSON Extractor (If Needed)
+
 Right-click on HTTP Request > Add > Post Processors > JSON Extractor.
 
 Configure the JSON Extractor:
@@ -84,7 +85,8 @@ In Faveo, we use the JSON Extractor to extract data from the response.
 
 ![image](https://github.com/ladybirdweb/performance-testing/assets/153915182/e3c41fd0-e4fe-4e04-ac62-97df4776de89)
 
-Step 6: Add a CSV Dataset Config
+* Step 6: Add a CSV Dataset Config
+
 Right-click on Thread Group > Add > Config Element > CSV Data Set Config.
 
 Configure the CSV Data Set Config:
@@ -106,7 +108,7 @@ The CSV Data Set Config element allows you to read data from a CSV file and use 
 
 ![image](https://github.com/ladybirdweb/performance-testing/assets/153915182/87cb36b6-95d8-4a6b-a45b-2fea343d5a56)
 
-Step 7: Add an HTTP Cookie Manager
+* Step 7: Add an HTTP Cookie Manager
 
 Right-click on Thread Group > Add > Config Element > HTTP Cookie Manager.
 
@@ -121,6 +123,7 @@ _JMeter Uses ${variable} to access the variable created in different modules thi
 
 
 * Step 8: Add Listeners
+
 Right-click on Thread Group > Add > Listener > View Results Tree.
 
 Right-click on Thread Group > Add > Listener > Summary Report.
