@@ -8,4 +8,6 @@ This wiki aims to provide comprehensive information on performance testing metho
 
 [JMeter Installation](https://github.com/ladybirdweb/performance-testing/wiki/Jmeter-Installation)
 
+[How to Create API load testcases](https://github.com/ladybirdweb/performance-testing/wiki/Creating-a-Load-Test-Plan)
+
 
