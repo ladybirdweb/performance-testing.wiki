@@ -6,4 +6,6 @@ This wiki aims to provide comprehensive information on performance testing metho
 
 ### Using Jmeter for API performance Testing 
 
+[JMeter Installation](https://github.com/ladybirdweb/performance-testing/wiki/Jmeter-Installation)
+
 
