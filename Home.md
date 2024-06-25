@@ -20,5 +20,5 @@ This wiki aims to provide comprehensive information on performance testing metho
 
 [Configuring GUI test cases](https://github.com/ladybirdweb/performance-testing/wiki/Configuring-GUI-test-Cases)
 
-[Executing an GUI TestCase](https://github.com/ladybirdweb/performance-testing/wiki/Executing-A-GUI-Test-Case)
+[Executing a GUI TestCase](https://github.com/ladybirdweb/performance-testing/wiki/Executing-A-GUI-Test-Case)
 
