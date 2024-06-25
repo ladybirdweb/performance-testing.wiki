@@ -15,6 +15,22 @@ _**iperf -s  # On server**_
 _**iperf -c server_ip  # On client**_
 
 
+* Update your Test Plan from JMeter GUI : 
+
+=> Step to update the Plan : 
+
+1. Pull the script from the Repository.
+
+2. Open the script in JMeter GUI. 
+
+3. Update the API endpoint and Instance URL details 
+
+4. Check and update the path and content of CSV files (containing user details , ticket details , reply details) in CSV Config module.
+
+5. Check and update the path of attachments in "Ticket Detail" CSV.
+
+6. Check and update the variable being fetched from the CSV files or handled using cookie manager module.
+
 * Save Your Test Plan from JMeter GUI :
 
 File > Save.
