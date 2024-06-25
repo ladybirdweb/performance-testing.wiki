@@ -55,7 +55,8 @@ While the test is running, monitor CPU, RAM, and average load .
 
 Here are the steps to do this:
 
-Open a New Terminal:
+1.Open a New Terminal:
+
 Launch a terminal on your local machine.
 
 2.SSH to the Server:
