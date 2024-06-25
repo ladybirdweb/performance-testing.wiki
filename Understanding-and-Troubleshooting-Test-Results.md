@@ -24,7 +24,9 @@ Interpreting results correctly is essential for identifying bottlenecks, optimis
 
 2. Even on Correct test script and credentials , instance might give "token expired" response . Check with the developers and ask about "CsrfToken".
 
-3. Sometimes due to null values in the mandatory fields , Predefined Condition failed is received . Check the variables/parameters used to send data in the Http request.
+3. Sometimes due to null values in the mandatory fields , Predefined Condition failed is received . Check the variables/parameters used to send data in the HTTP request.
+
+4. In case duplicate results are visible in the listeners . Kindly toggle/disable the listeners in the script. Jtl files result can be seen even if listeners are disabled. 
 
 
 
