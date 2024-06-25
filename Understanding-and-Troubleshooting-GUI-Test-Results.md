@@ -20,5 +20,5 @@ Sometimes due to null values in the mandatory fields , Predefined Condition fail
 
 Handle the screen shots path so that GUI breakdown can be figured out when headless test cases are run. 
 
-Error due dependency can be handled with proper imports and jar files available online . 
+Error due to dependency can be handled with proper imports and jar files available online . 
 
