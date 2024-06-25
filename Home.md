@@ -18,3 +18,5 @@ This wiki aims to provide comprehensive information on performance testing metho
 
 [How to Integrate Selenium to JMeter](https://github.com/ladybirdweb/performance-testing/wiki/Integrating-Selenium-to-JMeter)
 
+[Configuring GUI test cases](https://github.com/ladybirdweb/performance-testing/wiki/Configuring-GUI-test-Cases)
+
