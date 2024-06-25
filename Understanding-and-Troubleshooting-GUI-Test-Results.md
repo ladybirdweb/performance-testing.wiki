@@ -10,7 +10,7 @@ Change in Instances may result in change in element ids , go through the inspect
 
 Repeat a test at least 4 times to get better understanding and accuracy of test results.
 
-Troubleshooting The Test-cases
+### Troubleshooting The Test-cases
 
 Keep Track of error logs and console , when running GUI test cases for better understanding about point of breakdown.
 
