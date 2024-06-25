@@ -16,3 +16,5 @@ This wiki aims to provide comprehensive information on performance testing metho
 
 ### Using Jmeter for GUI performance Testing
 
+[How to Integrate Selenium to JMeter](https://github.com/ladybirdweb/performance-testing/wiki/Integrating-Selenium-to-JMeter)
+
