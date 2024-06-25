@@ -14,40 +14,40 @@ ChromeDriver : A standalone server that implements the WebDriver protocol for Ch
 
 To run the JMeter test with Selenium WebDriver, add the following dependencies to the JMeter lib or lib/ext folder:
 
-Selenium Standalone Server: selenium-server-standalone-<version>.jar
+Selenium Standalone Server: _selenium-server-standalone-<version>.jar_
 
 Selenium WebDriver bindings:
 
-selenium-java-<version>.jar
+_selenium-java-<version>.jar_
 
-selenium-api-<version>.jar
+_selenium-api-<version>.jar_
 
-selenium-chrome-driver-<version>.jar (for Chrome)
+_selenium-chrome-driver-<version>.jar (for Chrome)_
 
-selenium-firefox-driver-<version>.jar (for Firefox)
+_selenium-firefox-driver-<version>.jar (for Firefox)_
 
-selenium-chromium-driver-<version>.jar
+_selenium-chromium-driver-<version>.jar_
 
-selenium-devtools-<version>.jar
+_selenium-devtools-<version>.jar_
 
-selenium-http-<version>.jar
+_selenium-http-<version>.jar_
 
-selenium-java-<version>.jar
+_selenium-java-<version>.jar_
 
-selenium-json-<version>.jar
+_selenium-json-<version>.jar_
 
-selenium-manager-<version>.jar
+_selenium-manager-<version>.jar_
 
-selenium-os-<version>.jar
+_selenium-os-<version>.jar_
 
-selenium-remote-driver-<version>.jar
+_selenium-remote-driver-<version>.jar_
 
-selenium-support-<version>.jar
+_selenium-support-<version>.jar_
 
 
 Other Required Libraries:
 
-commons-csv-<version>.jar
+_commons-csv-<version>.jar_
 
 Above files are part of zip files downloaded collectively as selenium-java-version.zip and commans-csv-version.zip.
 
