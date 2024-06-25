@@ -11,3 +11,5 @@ This wiki aims to provide comprehensive information on performance testing metho
 [How to Create API load testcases](https://github.com/ladybirdweb/performance-testing/wiki/Creating-a-Load-Test-Plan)
 
 [Executing an API TestCase](https://github.com/ladybirdweb/performance-testing/wiki/Executing-An-API-Test-Case)
+
+[How to Understand and Troubleshoot Test Results](https://github.com/ladybirdweb/performance-testing/wiki/Understanding-and-Troubleshooting-Test-Results)
