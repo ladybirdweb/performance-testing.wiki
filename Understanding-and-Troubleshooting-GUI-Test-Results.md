@@ -1,4 +1,4 @@
-**Points to Remember :**
+### Points to Remember :
 
 Use "View Results in Tree" to see detailed error in case a field cannot be detected or test is stuck. 
 
