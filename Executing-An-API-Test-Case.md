@@ -20,10 +20,7 @@ Before Running Test Run , Use iPerf to check the bitrate between the server and 
 4. Check and update the path and content of CSV files (containing user details , ticket details , reply details) in CSV Config module.
 5. Check and update the path of attachments in "Ticket Detail" CSV.
 6. Check and update the variable being fetched from the CSV files or handled using cookie manager module.
-
-### Save Your Test Plan from JMeter GUI
-
-File > Save.
+7. Save Your Test Plan from JMeter GUI: File > Save.
 
 ### Run the test on personal command line/terminal
 
