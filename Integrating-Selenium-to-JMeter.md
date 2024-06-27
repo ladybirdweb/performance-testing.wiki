@@ -13,7 +13,7 @@ To run the JMeter test with Selenium WebDriver, add the following dependencies t
 
 Selenium Standalone Server: _selenium-server-standalone-<version>.jar_
 
-**Selenium WebDriver bindings:**
+**Selenium WebDriver bindings**
 
 * _selenium-java-<version>.jar_
 * _selenium-api-<version>.jar_
@@ -30,7 +30,7 @@ Selenium Standalone Server: _selenium-server-standalone-<version>.jar_
 * _selenium-support-<version>.jar_
 
 
-**Other Required Libraries:**
+**Other Required Libraries**
 
 _commons-csv-<version>.jar_
 
