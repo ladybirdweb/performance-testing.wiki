@@ -1,41 +1,33 @@
-_Testruns in JMeter use 2 different terminals:_
+Testruns in JMeter use 2 different terminals:_
 
-_1. Faveo Server terminal : Terminal for Server, here Faveo is running , used to run top command._
+1. Faveo Server terminal : Terminal for Server, here Faveo is running , used to run top command._
 
-_2. JMeter Terminal : Terminal for JMeter , here jmeter test execution command is running , used to get summary and execution updates._
+1. JMeter Terminal : Terminal for JMeter , here jmeter test execution command is running , used to get summary and execution updates._
 
-### Steps to Execute an API Test Plan :
+**Steps to Execute an API Test Plan**
 
-* Check Network Performance with iPerf (Installation required if not already installed):
+Check Network Performance with iPerf (Installation required if not already installed):
 
 Before Running Test Run , Use iPerf to check the bitrate between the server and tester:
 
-_**iperf -s  # On server**_
+* **iperf -s  # On server**_
+* **iperf -c server_ip  # On client**_
 
-_**iperf -c server_ip  # On client**_
 
-
-* Update your Test Plan from JMeter GUI : 
-
-=> Step to update the Plan : 
+**Update your Test Plan from JMeter GUI **
 
 1. Pull the script from the Repository.
-
 2. Open the script in JMeter GUI. 
-
 3. Update the API endpoint and Instance URL details 
-
 4. Check and update the path and content of CSV files (containing user details , ticket details , reply details) in CSV Config module.
-
 5. Check and update the path of attachments in "Ticket Detail" CSV.
-
 6. Check and update the variable being fetched from the CSV files or handled using cookie manager module.
 
-* Save Your Test Plan from JMeter GUI :
+**Save Your Test Plan from JMeter GUI**
 
 File > Save.
 
-* Run the Test on personal Command Line/Terminal :
+**Run the Test on personal Command Line/Terminal**
 
 For better and more accurate test results, run the test on a command line terminal in Linux and store the results in a JTL file. This avoids the overhead introduced by the GUI.
 
