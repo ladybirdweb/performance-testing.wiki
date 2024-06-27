@@ -1,4 +1,4 @@
-## Pre-requisites:
+## Pre-requisites
 
 Java Development Kit (JDK) installed on your machine.
 
