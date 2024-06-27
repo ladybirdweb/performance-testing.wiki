@@ -11,7 +11,7 @@ This document list down steps to implement performance testing for Faveo range o
 
 * [How to create API load test cases](https://github.com/ladybirdweb/performance-testing/wiki/Creating-a-Load-Test-Plan)
 * [Executing an API test cases](https://github.com/ladybirdweb/performance-testing/wiki/Executing-An-API-Test-Case)
-* [How to understand and troubleshoot test results](https://github.com/ladybirdweb/performance-testing/wiki/Understanding-and-Troubleshooting-Test-Results)
+* [Understanding and troubleshooting test results](https://github.com/ladybirdweb/performance-testing/wiki/Understanding-and-Troubleshooting-Test-Results)
 
 ## Using Jmeter for GUI performance Testing
 
