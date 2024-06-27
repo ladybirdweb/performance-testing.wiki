@@ -17,6 +17,6 @@ This document list down steps to implement performance testing for Faveo range o
 
 * [How to integrate Selenium to JMeter](https://github.com/ladybirdweb/performance-testing/wiki/Integrating-Selenium-to-JMeter)
 * [Configuring GUI test cases](https://github.com/ladybirdweb/performance-testing/wiki/Configuring-GUI-test-Cases)
-* [Executing a GUI test cases](https://github.com/ladybirdweb/performance-testing/wiki/Executing-A-GUI-Test-Case)
+* [Executing an GUI test cases](https://github.com/ladybirdweb/performance-testing/wiki/Executing-A-GUI-Test-Case)
 * [Understanding and troubleshooting GUI test results](https://github.com/ladybirdweb/performance-testing/wiki/Understanding-and-Troubleshooting-GUI-Test-Results)
 
