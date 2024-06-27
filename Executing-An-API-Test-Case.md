@@ -1,8 +1,7 @@
-Testruns in JMeter use 2 different terminals:_
+**Testruns in JMeter use 2 different terminals**
 
-1. Faveo Server terminal : Terminal for Server, here Faveo is running , used to run top command._
-
-1. JMeter Terminal : Terminal for JMeter , here jmeter test execution command is running , used to get summary and execution updates._
+1. **Faveo Server terminal:** Terminal for Server, here Faveo is running , used to run top command.
+2. **JMeter Terminal:** Terminal for JMeter , here jmeter test execution command is running , used to get summary and execution updates.
 
 **Steps to Execute an API Test Plan**
 
