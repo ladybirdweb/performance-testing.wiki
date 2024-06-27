@@ -21,6 +21,7 @@ Right-click on Test Plan > Add > Threads (Users) > Thread Group.
 * Loop Count: Number of times to execute the test.
 
 **Thread Group**
+
 The Thread Group is the starting point for any JMeter test plan. It defines the number of threads (users) that will be simulated, the ramp-up period over which the threads will start, and the number of times the test will loop. It acts as a container for samplers, logic controllers, and other test elements. Proper configuration of the Thread Group is crucial to accurately simulate the desired load on the API.
 
 ![image](https://github.com/ladybirdweb/performance-testing/assets/153915182/f9aa4145-6c1a-4934-a4f1-31b5629e56b4)
@@ -54,6 +55,7 @@ Right-click on HTTP Request > Add > Post Processors > Boundary Extractor.
 * Match No.: Which occurrence to extract (default is 1).
 
 **Boundary Extractor**
+
 The Boundary Extractor is a post-processor used to extract specific values from a response based on text boundaries. This is useful when you want to capture values that are between known start and end text patterns in the response data.
 In Faveo, we use the Boundary Extractor to get the cookie name and value.
 
@@ -69,6 +71,7 @@ Right-click on HTTP Request > Add > Post Processors > JSON Extractor.
 * Reference Names: Variables to store extracted data.
 
 **JSON Extractor**
+
 The JSON Extractor is a post-processor used to extract specific values from a JSON response using JSONPath expressions. This is useful for dynamically handling data returned by the server, such as tokens or IDs, which can be used in subsequent requests.
 In Faveo, we use the JSON Extractor to extract data from the response.
 
@@ -91,6 +94,7 @@ Right-click on Thread Group > Add > Config Element > CSV Data Set Config.
 * Sharing mode: All threads/Current thread group
 
 **CSV Dataset Config**
+
 The CSV Data Set Config element allows you to read data from a CSV file and use it in your test plan. This is useful for parameterizing your tests, such as sending different inputs for each simulated user or request iteration.
 
 ![image](https://github.com/ladybirdweb/performance-testing/assets/153915182/87cb36b6-95d8-4a6b-a45b-2fea343d5a56)
@@ -101,6 +105,7 @@ The CSV Data Set Config element allows you to read data from a CSV file and use 
 * This manager stores and sends cookies across multiple requests.
 
 **HTTP Cookie Manager**
+
 The HTTP Cookie Manager stores and manages cookies during the test. It automatically handles cookies similar to how a web browser does, making it essential for maintaining session information between requests. Cookies are also used for authentication purposes in the testing environment.
 
 ![image](https://github.com/ladybirdweb/performance-testing/assets/153915182/ec5d47ec-b080-46eb-9f31-68c9fa2697d7)
@@ -114,16 +119,20 @@ _JMeter Uses ${variable} to access the variable created in different modules thi
 * Right-click on Thread Group > Add > Listener > Summary Report.
 
 **Listeners**
+
 Listeners are components that collect and display results of the test execution.
 
 **View Results Tree:**
+
 This listener shows detailed results of each request, including request and response data. It is useful for debugging and verifying that the test is running correctly.
 
 **Summary Report:**
+
 This listener provides aggregate statistics of the test results, such as the number of requests, average response time, min/max response times, and throughput. It is useful for analyzing the overall performance of the API.
 
 ![image](https://github.com/ladybirdweb/performance-testing/assets/153915182/adc77fbd-fe60-4aaa-888d-db3e6ac46f87)
 
 **HTTP Header Manager**
+
 In Faveo, we use the HTTP Header Manager when there is a need to add headers for the APIs under HTTP Request. The HTTP Header Manager lets you add or override HTTP request headers, such as Content-Type, Authorization, or custom headers. This is essential for sending the correct metadata required by the server.
 
