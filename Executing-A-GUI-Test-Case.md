@@ -41,10 +41,10 @@ Here are the steps to do this:
 Launch a terminal on your local machine.
 
 2. **SSH to the Server:**
-Connect to the server where the Faveo instance is running. Replace username and server_ip with your actual server credentials. command: ssh username@server_ip
+Connect to the server where the Faveo instance is running. Replace username and server_ip with your actual server credentials. command: _**ssh username@server_ip**_
 
 3. **Run the top Command:**
-Once connected to the server, run the top command to monitor CPU, RAM, and average load in real-time. command: top
+Once connected to the server, run the top command to monitor CPU, RAM, and average load in real-time. command: _**top**_
 
 ### Analyze results
 * Once the test is complete, open the JTL file in JMeter GUI to check the results.
