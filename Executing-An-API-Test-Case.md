@@ -9,8 +9,8 @@ Check Network Performance with iPerf (Installation required if not already insta
 
 Before Running Test Run , Use iPerf to check the bitrate between the server and tester:
 
-* **iperf -s  # On server**_
-* **iperf -c server_ip  # On client**_
+* **iperf -s  # On server**
+* **iperf -c server_ip  # On client**
 
 
 **Update your test llan from JMeter GUI**
@@ -30,13 +30,11 @@ File > Save.
 
 For better and more accurate test results, run the test on a command line terminal in Linux and store the results in a JTL file. This avoids the overhead introduced by the GUI.
 
-Use the following command to run the test: _**jmeter -n -t your_test_plan.jmx -l results.jtl**_
-
--n specifies non-GUI mode.
-
--t specifies the **path to the test plan file.**
-
--l specifies the **path to the results file.**
+Use the following command to run the test: 
+* jmeter -n -t your_test_plan.jmx -l results.jtl
+* -n specifies non-GUI mode.
+* -t specifies the **path to the test plan file.**
+* -l specifies the **path to the results file.**
 
 **Monitor Server Performance**
 
