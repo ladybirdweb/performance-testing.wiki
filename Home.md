@@ -6,7 +6,7 @@ This wiki aims to provide comprehensive information on performance testing metho
 
 ## Installation
 
-[Installation steps](https://github.com/ladybirdweb/performance-testing/wiki/Jmeter-Installation)
+* [Installation steps](https://github.com/ladybirdweb/performance-testing/wiki/Jmeter-Installation)
 
 ## Using Jmeter for API performance Testing 
 
