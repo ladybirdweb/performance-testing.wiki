@@ -4,16 +4,14 @@
 2. **JMeter terminal:** Terminal for JMeter , here jmeter test execution command is running , used to get summary and execution updates.
 
 
-### Steps to Execute an GUI Test Plan
+### Steps to Execute an GUI test plan
 * Check Network Performance with iPerf (Installation required if not already installed)
 * Before Running Test Run , Use iPerf to check the bitrate between the server and tester
 * iperf -s # On server
 * iperf -c server_ip # On client
 
 
-* Update your test plan from JMeter GUI:
-
-Step to update the Plan :
+### Update your test plan from JMeter GUI
 
 * Pull the script from the Repository.
 * Open the script in JMeter GUI.
