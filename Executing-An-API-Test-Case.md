@@ -1,4 +1,4 @@
-**Testruns in JMeter use 2 different terminals**
+**Test runs in JMeter use 2 different terminals**
 
 1. **Faveo Server terminal:** Terminal for Server, here Faveo is running , used to run top command.
 2. **JMeter Terminal:** Terminal for JMeter , here jmeter test execution command is running , used to get summary and execution updates.
@@ -33,8 +33,8 @@ For better and more accurate test results, run the test on a command line termin
 Use the following command to run the test: 
 * jmeter -n -t your_test_plan.jmx -l results.jtl
 * -n specifies non-GUI mode.
-* -t specifies the **path to the test plan file.**
-* -l specifies the **path to the results file.**
+* -t specifies the _path to the test plan file._
+* -l specifies the _path to the results file._
 
 **Monitor Server Performance**
 
