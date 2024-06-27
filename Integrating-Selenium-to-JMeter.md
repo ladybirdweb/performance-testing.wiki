@@ -11,10 +11,10 @@
 
 To run the JMeter test with Selenium WebDriver, add the following dependencies to the JMeter lib or lib/ext folder
 
-Selenium Standalone Server: _selenium-server-standalone-<version>.jar_
+**Selenium Standalone Server:** 
+* _selenium-server-standalone-<version>.jar_
 
 **Selenium WebDriver bindings**
-
 * _selenium-java-<version>.jar_
 * _selenium-api-<version>.jar_
 * _selenium-chrome-driver-<version>.jar (for Chrome)_
@@ -31,8 +31,7 @@ Selenium Standalone Server: _selenium-server-standalone-<version>.jar_
 
 
 **Other Required Libraries**
-
-_commons-csv-<version>.jar_
+* _commons-csv-<version>.jar_
 
 Above files are part of zip files downloaded collectively as selenium-java-version.zip and commans-csv-version.zip.
 
