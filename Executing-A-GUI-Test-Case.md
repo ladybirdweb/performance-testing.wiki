@@ -24,7 +24,7 @@ Step to update the Plan :
 * Check and update the path where the screenshot during the test run will be saved. 
 * Save Your Test Plan from JMeter GUI: File > Save.
 
-* Run the Test on personal Command Line/Terminal :
+### Run the test on personal command line/terminal
 
 For better and more accurate test results, run the test on a command line terminal in Linux and store the results in a JTL file. This avoids the overhead introduced by the GUI.
 
@@ -39,13 +39,13 @@ While the test is running, monitor CPU, RAM, and average load .
 
 Here are the steps to do this:
 
-1. Open a New Terminal:
+1. **Open a New Terminal:**
 Launch a terminal on your local machine.
 
-2. SSH to the Server:
+2. **SSH to the Server:**
 Connect to the server where the Faveo instance is running. Replace username and server_ip with your actual server credentials. command: ssh username@server_ip
 
-3. Run the top Command:
+3. **Run the top Command:**
 Once connected to the server, run the top command to monitor CPU, RAM, and average load in real-time. command: top
 
 ### Analyze results
