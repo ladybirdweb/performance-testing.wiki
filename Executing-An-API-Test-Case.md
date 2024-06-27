@@ -9,8 +9,8 @@ Check Network Performance with iPerf (Installation required if not already insta
 
 Before Running Test Run , Use iPerf to check the bitrate between the server and tester:
 
-* **iperf -s  # On server**
-* **iperf -c server_ip  # On client**
+* iperf -s  # On server
+* iperf -c server_ip  # On client
 
 
 **Update your test llan from JMeter GUI**
