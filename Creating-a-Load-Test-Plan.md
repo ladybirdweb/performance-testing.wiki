@@ -31,7 +31,7 @@ The Thread Group is the starting point for any JMeter test plan. It defines the 
 
 Right-click on Thread Group > Add > Sampler > HTTP Request.
 
-Configure the HTTP Request:
+**Configure the HTTP Request:**
 
 * Server Name or IP: The API server address.
 * Path: The endpoint path.
@@ -39,6 +39,7 @@ Configure the HTTP Request:
 * Parameters: Add any necessary parameters for the request (form values).
 
 **HTTP Request as Sampler**
+
 The HTTP Request sampler is used to send HTTP/HTTPS requests to a web server. It is a crucial component in JMeter for simulating a user's request to an API endpoint. The sampler allows you to specify the URL, request method (GET, POST, PUT, DELETE, etc.), and any necessary parameters or body data.
 
 ![image](https://github.com/ladybirdweb/performance-testing/assets/153915182/20d51afa-a450-44a0-9916-b02d17a6e13d)
