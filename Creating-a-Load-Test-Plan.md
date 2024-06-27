@@ -3,7 +3,7 @@ _Steps highlighted below consist of generally used modules of Jmeter for Testcas
 _TestCases Created for API are created using Jmeter GUI . Any Changes in Testcases are recommended to be done using JMeter GUI_
 
 
-## Steps to Create API Load Plan : 
+## Steps to Create API Load Plan 
 
 **Step 1:** Open JMeter
 
