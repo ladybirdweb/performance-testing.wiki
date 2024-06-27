@@ -13,7 +13,7 @@ Before Running Test Run , Use iPerf to check the bitrate between the server and 
 * iperf -c server_ip  # On client
 
 
-**Update your test llan from JMeter GUI**
+**Update your test plan from JMeter GUI**
 
 1. Pull the script from the Repository.
 2. Open the script in JMeter GUI. 
