@@ -1,8 +1,7 @@
-Welcome to the performance-testing wiki!
 
 ## Introduction
 
-This wiki aims to provide comprehensive information on performance testing methodologies, tools, best practices, and troubleshooting tips.
+This document list down steps to implement performance testing for Faveo range of products. This document will have steps to show to install the required tools and how to use them
 
 ## Installation
 
