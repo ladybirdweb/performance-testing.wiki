@@ -1,6 +1,6 @@
 # Prerequisites
 
-### Software Requirements
+### Software requirements
 
 * **JMeter:** Install the latest version from the [Apache JMeter website](https://jmeter.apache.org/).
 * **Java:** Ensure that Java is installed and configured correctly on your machine.
@@ -11,10 +11,10 @@
 
 To run the JMeter test with Selenium WebDriver, add the following dependencies to the JMeter lib or lib/ext folder
 
-**Selenium Standalone Server:** 
+**Selenium standalone server:** 
 * _selenium-server-standalone-<version>.jar_
 
-**Selenium WebDriver bindings**
+**Selenium web driver bindings**
 * _selenium-java-<version>.jar_
 * _selenium-api-<version>.jar_
 * _selenium-chrome-driver-<version>.jar (for Chrome)_
@@ -30,7 +30,7 @@ To run the JMeter test with Selenium WebDriver, add the following dependencies t
 * _selenium-support-<version>.jar_
 
 
-**Other Required Libraries**
+**Other required libraries**
 * _commons-csv-<version>.jar_
 
 Above files are part of zip files downloaded collectively as selenium-java-version.zip and commans-csv-version.zip.
