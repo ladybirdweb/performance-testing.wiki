@@ -26,8 +26,7 @@ Before Running Test Run , Use iPerf to check the bitrate between the server and 
 
 For better and more accurate test results, run the test on a command line terminal in Linux and store the results in a JTL file. This avoids the overhead introduced by the GUI.
 
-**Use the following command to run the test:**
-* jmeter -n -t your_test_plan.jmx -l results.jtl
+**Use the following command to run the test:** jmeter -n -t your_test_plan.jmx -l results.jtl
 * -n specifies non-GUI mode.
 * -t specifies the _path to the test plan file._
 * -l specifies the _path to the results file._
