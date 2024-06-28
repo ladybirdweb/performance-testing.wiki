@@ -1,7 +1,7 @@
 ## Test runs in JMeter use 2 different terminals
 
-1. **Faveo Server terminal:** Terminal for Server, here Faveo is running , used to run top command.
-2. **JMeter Terminal:** Terminal for JMeter , here jmeter test execution command is running , used to get summary and execution updates.
+1. _**Faveo Server terminal:** Terminal for Server, here Faveo is running , used to run top command._
+2. _**JMeter Terminal:** Terminal for JMeter , here jmeter test execution command is running , used to get summary and execution updates._
 
 ### Steps to Execute an GUI Test Plan
 
