@@ -84,15 +84,12 @@ Right-click on Thread Group > Add > Config Element > CSV Data Set Config.
 
 **Configure the CSV Data Set Config:**
 
-* Filename:/path/to/your/csvfile.csv
-
-* Variable Names: variable1,variable2,...
-
-**Delimiter: ,**
-
-* Recycle on EOF: True/False
-* Stop thread on EOF: True/False
-* Sharing mode: All threads/Current thread group
+* **Filename:** /path/to/your/csvfile.csv
+* **Variable Names:** variable1,variable2,...
+* **Delimiter:** ,
+* **Recycle on EOF:** True/False
+* **Stop thread on EOF:** True/False
+* **Sharing mode:** All threads/Current thread group
 
 **CSV Dataset Config**
 
