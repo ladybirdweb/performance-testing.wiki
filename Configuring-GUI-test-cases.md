@@ -21,7 +21,9 @@ Written selenium script in JSR223 editor part.
 To parameterise your test with different data, use the CSV Data Set Config element:
 
 **Test Plan:**
+
   Add a CSV Data Set Config to the Thread Group.
+
   CSV Data Set Config Configuration:
 * **Filename:** /path/to/your/csvfile.csv
 * **Variable Names:** variable1,variable2,...
