@@ -32,8 +32,10 @@ To run the JMeter test with Selenium WebDriver, add the following dependencies t
 * _selenium-support-<version>.jar_
 
 
-**Other required libraries**"
+**Other required libraries**
+
 Download the zip file from [Apache Commons Download](https://commons.apache.org/proper/commons-csv/download_csv.cgi) and  add 
+
 * _commons-csv-<version>.jar_ 
 
 Above files are part of zip files downloaded collectively as selenium-java-version.zip and commans-csv-version.zip.
